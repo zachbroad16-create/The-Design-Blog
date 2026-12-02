@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02T20:11:46.948130+00:00",
+ "updated": "2026-12-02T23:00:20.642139+00:00",
  "sources": [
   {
    "name": "Core77",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "name": "Yanko Design",
@@ -42,6 +42,44 @@
   "https://www.yankodesign.com/feed/"
  ],
  "articles": [
+  {
+   "id": "https://www.yankodesign.com/2026/12/02/a-campus-nap-pod-for-resting-without-an-audience/?utm_source=rss&utm_medium=rss&utm_campaign=a-campus-nap-pod-for-resting-without-an-audience",
+   "title": "A Campus Nap Pod for Resting Without an Audience",
+   "link": "https://www.yankodesign.com/2026/12/02/a-campus-nap-pod-for-resting-without-an-audience/?utm_source=rss&utm_medium=rss&utm_campaign=a-campus-nap-pod-for-resting-without-an-audience",
+   "summary": "A Campus Nap Pod for Resting Without an Audience A campus lounge is an easy place to sit down and a surprisingly awkward place to lie down. You can spend the gap between classes...",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/a-campus-nap-pod-for-resting-without-an-audience/nudu-01.jpg",
+   "source": "Yanko Design",
+   "published": "2026-12-02T22:30:27+00:00",
+   "categories": [
+    "products"
+   ]
+  },
+  {
+   "id": "https://www.yankodesign.com/2026/12/02/399-iphone-neo-concept-ditches-the-notch-and-keeps-magsafe/?utm_source=rss&utm_medium=rss&utm_campaign=399-iphone-neo-concept-ditches-the-notch-and-keeps-magsafe",
+   "title": "$399 iPhone Neo concept ditches the notch and keeps MagSafe",
+   "link": "https://www.yankodesign.com/2026/12/02/399-iphone-neo-concept-ditches-the-notch-and-keeps-magsafe/?utm_source=rss&utm_medium=rss&utm_campaign=399-iphone-neo-concept-ditches-the-notch-and-keeps-magsafe",
+   "summary": "$399 iPhone Neo concept ditches the notch and keeps MagSafe This $399 iPhone Neo Concept Brings Back the iPhone 5c’s Candy Colors The iPhone 5c came in green, blue, yellow, pink, and white, then was...",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/662932/iphone_neo_concept_1.jpg",
+   "source": "Yanko Design",
+   "published": "2026-12-02T21:30:14+00:00",
+   "categories": [
+    "styles",
+    "products"
+   ]
+  },
+  {
+   "id": "https://www.yankodesign.com/2026/12/02/ulefones-399-atom-4-is-a-windows-pc-small-enough-to-disappear-behind-your-screen/?utm_source=rss&utm_medium=rss&utm_campaign=ulefones-399-atom-4-is-a-windows-pc-small-enough-to-disappear-behind-your-screen",
+   "title": "Ulefone’s $399 Atom 4 is a Windows PC small enough to disappear behind your screen",
+   "link": "https://www.yankodesign.com/2026/12/02/ulefones-399-atom-4-is-a-windows-pc-small-enough-to-disappear-behind-your-screen/?utm_source=rss&utm_medium=rss&utm_campaign=ulefones-399-atom-4-is-a-windows-pc-small-enough-to-disappear-behind-your-screen",
+   "summary": "Ulefone’s $399 Atom 4 is a Windows PC small enough to disappear behind your screen Ulefone, the company you might recognize for rugged smartphones, has made a desktop PC small enough to sit in your palm. Apparently, building…",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/draft-ulefone/ulefone_atom_4_mini_pc_1.jpg",
+   "source": "Yanko Design",
+   "published": "2026-12-02T20:20:11+00:00",
+   "categories": [
+    "products",
+    "companies"
+   ]
+  },
   {
    "id": "https://www.yankodesign.com/2026/12/02/how-iron-mans-repulsor-beams-work-explained-part-by-part/?utm_source=rss&utm_medium=rss&utm_campaign=how-iron-mans-repulsor-beams-work-explained-part-by-part",
    "title": "How Iron Man’s Repulsor Beams Work, Explained Part By Part",
