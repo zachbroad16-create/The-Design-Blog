@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:33:39.265430+00:00",
+ "updated": "2026-12-03T17:17:43.142176+00:00",
  "sources": [
   {
    "name": "Core77",
@@ -42,6 +42,28 @@
   "https://www.yankodesign.com/feed/"
  ],
  "articles": [
+  {
+   "id": "https://www.core77.com/posts/146077/A-Soft-Bodied-Twist-to-Deploy-Gel-Pen",
+   "title": "A Soft-Bodied Twist-to-Deploy Gel Pen",
+   "link": "https://www.core77.com/posts/146077/A-Soft-Bodied-Twist-to-Deploy-Gel-Pen",
+   "summary": "Up until now, fanatically-designed stationery goods have been the domain of Japanese companies. But now Chinese brand Shanghai KACO throws their hat into the ring, with this Twist Gel Pen . While conventional pens rely on clicks and…",
+   "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1859093_lead_400_146077_.jpg",
+   "source": "Core77",
+   "published": "2026-12-03T16:00:00+00:00",
+   "categories": [
+    "companies"
+   ]
+  },
+  {
+   "id": "https://www.core77.com/posts/146074/Researchers-Train-AI-to-Predict-Mortality-Based-on-a-Headshot",
+   "title": "Researchers Train AI to Predict Mortality Based on a Headshot",
+   "link": "https://www.core77.com/posts/146074/Researchers-Train-AI-to-Predict-Mortality-Based-on-a-Headshot",
+   "summary": "If you've ever had the flu, and looked at your face in the bathroom mirror, you can see that you look like hell. We all know what sick looks like. So do doctors, who \"can often tell at…",
+   "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1859031_lead_400_146074_.jpg",
+   "source": "Core77",
+   "published": "2026-12-03T15:00:00+00:00",
+   "categories": []
+  },
   {
    "id": "https://www.yankodesign.com/2026/12/03/motorola-signature-27-review-a-flagship-comeback-with-a-style-of-its-own/?utm_source=rss&utm_medium=rss&utm_campaign=motorola-signature-27-review-a-flagship-comeback-with-a-style-of-its-own",
    "title": "Motorola Signature 27 Review: A Flagship Comeback with a Style of Its Own",
