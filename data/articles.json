@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:20:41.181495+00:00",
+ "updated": "2026-12-05T07:30:30.055686+00:00",
  "sources": [
   {
    "name": "Core77",
@@ -42,6 +42,18 @@
   "https://www.yankodesign.com/feed/"
  ],
  "articles": [
+  {
+   "id": "https://www.dezeen.com/2026/12/05/pantone-colour-of-the-year-aqua-this-week/",
+   "title": "This week Pantone revealed its Colour of the Year",
+   "link": "https://www.dezeen.com/2026/12/05/pantone-colour-of-the-year-aqua-this-week/",
+   "summary": "This week on Dezeen, we revealed Pantone's Colour of the Year for 2027 – a watery turqoise called Aqua Splash.",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/b-aqua-splash-colour-of-the-year-pantone-2027-1643x2048-1-1024x1024.jpg",
+   "source": "Dezeen",
+   "published": "2026-12-05T06:00:00+00:00",
+   "categories": [
+    "styles"
+   ]
+  },
   {
    "id": "https://www.yankodesign.com/2026/12/04/this-stunning-titanium-edc-knife-weighs-just-3-4-ounces-and-cuts-like-a-dream/?utm_source=rss&utm_medium=rss&utm_campaign=this-stunning-titanium-edc-knife-weighs-just-3-4-ounces-and-cuts-like-a-dream",
    "title": "This Stunning Titanium EDC Knife Weighs Just 3.4 Ounces and Cuts Like a Dream",
@@ -8556,16 +8568,6 @@
     "products",
     "companies"
    ]
-  },
-  {
-   "id": "https://www.dezeen.com/2026/10/06/bar-shrimp-autex-audio-sound-panel/",
-   "title": "Bar Shrimp uses laser-etched acoustic panels to balance music and conversation",
-   "link": "https://www.dezeen.com/2026/10/06/bar-shrimp-autex-audio-sound-panel/",
-   "summary": "Cocktail bar and restaurant Bar Shrimp combines red velvet interiors with bespoke acoustic panels from Autex Acoustics to balance music and conversation, shown in this video produced by Dezeen. Located in Manchester, Bar Shrimp has a custom sound…",
-   "image": "https://static-2026.dezeen.com/uploads/2026/09/bar_shrimp_dezeen_2364_sq-411x411.png",
-   "source": "Dezeen",
-   "published": "2026-10-06T07:00:16+00:00",
-   "categories": []
   }
  ]
 }
