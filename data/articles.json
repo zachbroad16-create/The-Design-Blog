@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:05:17.797063+00:00",
+ "updated": "2026-12-10T16:51:56.338094+00:00",
  "sources": [
   {
    "name": "Core77",
@@ -42,6 +42,45 @@
   "https://www.yankodesign.com/feed/"
  ],
  "articles": [
+  {
+   "id": "https://www.core77.com/posts/146369/The-Most-Widely-Distributed-Package-Design-of-All-Time",
+   "title": "The Most Widely-Distributed Package Design of All Time?",
+   "link": "https://www.core77.com/posts/146369/The-Most-Widely-Distributed-Package-Design-of-All-Time",
+   "summary": "Yakult is a probiotic drink made of fermented milk. It was invented by Japanese microbiologist Minoru Shirota just over a century ago. From the 1930s to the 1960s, it was sold in glass bottles that were collected and…",
+   "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866075_lead_400_146369_.jpg",
+   "source": "Core77",
+   "published": "2026-12-10T16:00:00+00:00",
+   "categories": [
+    "materials"
+   ]
+  },
+  {
+   "id": "https://www.core77.com/posts/146366/The-Sleek-Surprising-Benjamin-Armchair",
+   "title": "The Sleek, Surprising Benjamin Armchair",
+   "link": "https://www.core77.com/posts/146366/The-Sleek-Surprising-Benjamin-Armchair",
+   "summary": "This Benjamin Armchair (perhaps a translation issue, as it has no arms) is by Brazilian industrial designer Gustavo Bittencourt . The solid wood frame supports a handwoven cane surface, and the legs are steel. Though modern in appearance…",
+   "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866054_lead_400_146366_.jpg",
+   "source": "Core77",
+   "published": "2026-12-10T15:00:00+00:00",
+   "categories": [
+    "materials",
+    "companies"
+   ]
+  },
+  {
+   "id": "https://www.yankodesign.com/2026/12/10/huawei-freebuds-7-review-light-on-the-ears-clear-on-calls/?utm_source=rss&utm_medium=rss&utm_campaign=huawei-freebuds-7-review-light-on-the-ears-clear-on-calls",
+   "title": "Huawei FreeBuds 7 Review: Light on the Ears, Clear on Calls",
+   "link": "https://www.yankodesign.com/2026/12/10/huawei-freebuds-7-review-light-on-the-ears-clear-on-calls/?utm_source=rss&utm_medium=rss&utm_campaign=huawei-freebuds-7-review-light-on-the-ears-clear-on-calls",
+   "summary": "Huawei FreeBuds 7 Review: Light on the Ears, Clear on Calls Huawei’s FreeBuds 7 brings a fresh look to the company’s open-fit earbuds. Gone is the sculptural, waterdrop-inspired shape of the previous two generations, replaced by...",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/huawei-freebuds-7-review-light-on-the-ears-clear-on-calls/huawei-freebuds-7-review-06.jpg",
+   "source": "Yanko Design",
+   "published": "2026-12-10T14:30:18+00:00",
+   "categories": [
+    "products",
+    "styles",
+    "companies"
+   ]
+  },
   {
    "id": "https://www.core77.com/posts/146365/No-Jack-Required-These-Chinese-SUVs-Can-Raise-One-Wheel-Off-the-Ground-and-Still-Drive",
    "title": "No Jack Required: These Chinese SUVs Can Raise One Wheel Off the Ground (and Still Drive)",
