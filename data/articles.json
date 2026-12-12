@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:54:11.420117+00:00",
+ "updated": "2026-12-12T10:33:57.588131+00:00",
  "sources": [
   {
    "name": "Core77",
@@ -42,6 +42,18 @@
   "https://www.yankodesign.com/feed/"
  ],
  "articles": [
+  {
+   "id": "https://www.dezeen.com/2026/12/12/bluetooth-speakers-designer-roundup/",
+   "title": "Six Bluetooth speakers aimed at design lovers",
+   "link": "https://www.dezeen.com/2026/12/12/bluetooth-speakers-designer-roundup/",
+   "summary": "Bluetooth and WiFi-enabled speakers have become ubiquitous in modern homes, but not all are created equal. Here, we round up six that really earn their place on the shelf.",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/bluetooth-speakers-sq-1024x1024.jpg",
+   "source": "Dezeen",
+   "published": "2026-12-12T10:00:00+00:00",
+   "categories": [
+    "products"
+   ]
+  },
   {
    "id": "https://www.designboom.com/design/architectural-ornament-wooden-secretary-desk-historic-latvian-homes-andrejs-sosenko/",
    "title": "architectural ornament returns in wooden secretary desk referencing historic latvian homes",
@@ -10035,20 +10047,6 @@
    "categories": [
     "styles",
     "companies"
-   ]
-  },
-  {
-   "id": "https://www.designboom.com/technology/fiat-multiplay-concept-family-car-pickup-sliding-rear-module-paris-motor-show-2026/",
-   "title": "fiat multiplay concept transforms family car into pickup with sliding rear module",
-   "link": "https://www.designboom.com/technology/fiat-multiplay-concept-family-car-pickup-sliding-rear-module-paris-motor-show-2026/",
-   "summary": "fiat unveils the multiplay concept car at the 2026 paris motor show, with a sliding rear module that transforms a family vehicle into a pickup.",
-   "image": "https://www.designboom.com/wp-content/uploads/2026/10/fiat-multiplay-concept-family-car-pickup-sliding-rear-module-paris-motor-show-2026-designboom-3-500x400-22b08q85r721.jpg",
-   "source": "Designboom",
-   "published": "2026-10-13T10:31:40+00:00",
-   "categories": [
-    "automotive",
-    "products",
-    "styles"
    ]
   }
  ]
