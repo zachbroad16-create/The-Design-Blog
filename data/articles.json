@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:58:30.414437+00:00",
+ "updated": "2026-12-13T05:08:45.878737+00:00",
  "sources": [
   {
    "name": "Core77",
@@ -42,6 +42,18 @@
   "https://www.yankodesign.com/feed/"
  ],
  "articles": [
+  {
+   "id": "https://www.yankodesign.com/2026/12/12/5-thoughtful-christmas-gifts-and-design-finds-youll-want-to-keep-for-yourself/?utm_source=rss&utm_medium=rss&utm_campaign=5-thoughtful-christmas-gifts-and-design-finds-youll-want-to-keep-for-yourself",
+   "title": "5 Thoughtful Christmas Gifts and Design Finds you’ll want to keep for yourself",
+   "link": "https://www.yankodesign.com/2026/12/12/5-thoughtful-christmas-gifts-and-design-finds-youll-want-to-keep-for-yourself/?utm_source=rss&utm_medium=rss&utm_campaign=5-thoughtful-christmas-gifts-and-design-finds-youll-want-to-keep-for-yourself",
+   "summary": "5 Thoughtful Christmas Gifts and Design Finds you’ll want to keep for yourself My favorite Christmas gifts tend to be the ones that make an ordinary day a little better, even after Christmas is done and dusted. A...",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/5-thoughtful-christmas-gifts-and-design-finds-youll-want-to-keep-for-yourself/Benks-01.jpg",
+   "source": "Yanko Design",
+   "published": "2026-12-13T02:45:28+00:00",
+   "categories": [
+    "products"
+   ]
+  },
   {
    "id": "https://www.yankodesign.com/2026/12/12/a-no-sharpen-metal-pencil-makes-an-actually-useful-stocking-stuffer/?utm_source=rss&utm_medium=rss&utm_campaign=a-no-sharpen-metal-pencil-makes-an-actually-useful-stocking-stuffer",
    "title": "A No-Sharpen Metal Pencil Makes an Actually Useful Stocking Stuffer",
@@ -10121,18 +10133,6 @@
    "source": "Designboom",
    "published": "2026-10-14T07:40:13+00:00",
    "categories": []
-  },
-  {
-   "id": "https://www.dezeen.com/2026/10/14/microbites-plastic-cookie-southern-illinois-university-carbondale/",
-   "title": "NASA-backed research project creates 3D-printed cookies from plastic",
-   "link": "https://www.dezeen.com/2026/10/14/microbites-plastic-cookie-southern-illinois-university-carbondale/",
-   "summary": "Researchers at Southern Illinois University Carbondale have developed a 3D-printed cookie for space travel, using yeast to transform plastic and agricultural waste into an edible, protein-rich food. Named µBites, which is pronounced \"microbites\", the cookies were created for…",
-   "image": "https://static-2026.dezeen.com/uploads/2026/10/microbites-cookie-southern-illinois-university-carbondale_dezeen_1704_col_3-1024x1024.jpg",
-   "source": "Dezeen",
-   "published": "2026-10-14T05:00:00+00:00",
-   "categories": [
-    "materials"
-   ]
   }
  ]
 }
