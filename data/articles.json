@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:58:36.911011+00:00",
+ "updated": "2026-12-14T05:02:17.205484+00:00",
  "sources": [
   {
    "name": "Core77",
@@ -42,6 +42,19 @@
   "https://www.yankodesign.com/feed/"
  ],
  "articles": [
+  {
+   "id": "https://www.yankodesign.com/2026/12/13/pocket-sized-linux-computer-has-a-blackberry-style-keyboard-to-write-and-run-code/?utm_source=rss&utm_medium=rss&utm_campaign=pocket-sized-linux-computer-has-a-blackberry-style-keyboard-to-write-and-run-code",
+   "title": "Pocket-sized Linux computer has a BlackBerry-style keyboard to write and run code",
+   "link": "https://www.yankodesign.com/2026/12/13/pocket-sized-linux-computer-has-a-blackberry-style-keyboard-to-write-and-run-code/?utm_source=rss&utm_medium=rss&utm_campaign=pocket-sized-linux-computer-has-a-blackberry-style-keyboard-to-write-and-run-code",
+   "summary": "Pocket-sized Linux computer has a BlackBerry-style keyboard to write and run code Your smartphone can run AI models locally, play console-quality AAA games, and shoot video that would have impressed a Hollywood director a decade ago. Try...",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/664627/typixdeck_pro_1.jpg",
+   "source": "Yanko Design",
+   "published": "2026-12-14T02:45:07+00:00",
+   "categories": [
+    "products",
+    "styles"
+   ]
+  },
   {
    "id": "https://www.yankodesign.com/2026/12/13/5-best-gifts-for-design-lovers-of-december-2026/?utm_source=rss&utm_medium=rss&utm_campaign=5-best-gifts-for-design-lovers-of-december-2026",
    "title": "5 Best Gifts for Design Lovers of December 2026",
@@ -10118,32 +10131,6 @@
    "source": "Designboom",
    "published": "2026-10-15T10:00:17+00:00",
    "categories": [
-    "materials"
-   ]
-  },
-  {
-   "id": "https://www.dezeen.com/2026/10/15/jonas-hejduks-blurry-furnishings-are-deliberately-low-resolution/",
-   "title": "Jonas Hejduk's blurry furnishings are deliberately low resolution",
-   "link": "https://www.dezeen.com/2026/10/15/jonas-hejduks-blurry-furnishings-are-deliberately-low-resolution/",
-   "summary": "Designer Jonas Hejduk has released a collection of rugs and benches that have ambiguously pixellated aesthetics. Hejduk's focus on deliberately compressed, low-resolution versions of popular furnishings were informed by his childhood fixation with video game graphics. \"Youngsters like…",
-   "image": "https://static-2026.dezeen.com/uploads/2026/10/jonas-hejduk-low-res-furniture-rugs-bench_dezeen_2364_col_8-411x411.jpg",
-   "source": "Dezeen",
-   "published": "2026-10-15T05:00:21+00:00",
-   "categories": [
-    "styles",
-    "companies"
-   ]
-  },
-  {
-   "id": "https://www.designboom.com/design/dual-tone-solid-oak-tupi-lamp-estudio-gris-bird-rest/",
-   "title": "crafted from dual-tone solid oak, TUPI lamp by estudio gris resembles bird at rest",
-   "link": "https://www.designboom.com/design/dual-tone-solid-oak-tupi-lamp-estudio-gris-bird-rest/",
-   "summary": "designed by medellín-based estudio gris, tupi table lamp features a hand-turned solid oak body resembling a bird, complete with a dark wooden beak that conceals the light source to project a warm downward glow.",
-   "image": "https://www.designboom.com/wp-content/uploads/2026/10/tupi-table-lamp-estudio-gris-wood-bird-designboom-700-500x400-22b08q85r061.jpg",
-   "source": "Designboom",
-   "published": "2026-10-15T03:15:16+00:00",
-   "categories": [
-    "products",
     "materials"
    ]
   }
