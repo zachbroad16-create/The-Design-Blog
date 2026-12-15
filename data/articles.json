@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:54:52.397991+00:00",
+ "updated": "2026-12-15T08:13:47.556787+00:00",
  "sources": [
   {
    "name": "Core77",
@@ -42,6 +42,20 @@
   "https://www.yankodesign.com/feed/"
  ],
  "articles": [
+  {
+   "id": "https://www.designboom.com/design/bread-reimagined-unexpected-creative-potential-humble-loaf/",
+   "title": "bread, reimagined: the unexpected creative potential of a humble loaf",
+   "link": "https://www.designboom.com/design/bread-reimagined-unexpected-creative-potential-humble-loaf/",
+   "summary": "from traditional techniques to experiments with leftover baguettes, artists and designers explore the material possibilities, cultural significance, and unexpected second lives of bread.",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/bread-reimagined-unexpected-creative-potential-humble-loaf-designboom-700-500x400-22b08q85r992.jpg",
+   "source": "Designboom",
+   "published": "2026-12-15T03:10:27+00:00",
+   "categories": [
+    "products",
+    "materials",
+    "companies"
+   ]
+  },
   {
    "id": "https://www.yankodesign.com/2026/12/14/you-can-buy-gta-6s-snap-gun-on-amazon-just-not-in-the-us/?utm_source=rss&utm_medium=rss&utm_campaign=you-can-buy-gta-6s-snap-gun-on-amazon-just-not-in-the-us",
    "title": "You Can Buy GTA 6’s Snap Gun on Amazon. Just Not in the US.",
@@ -10344,31 +10358,6 @@
     "products",
     "materials",
     "companies"
-   ]
-  },
-  {
-   "id": "https://www.designboom.com/technology/porsche-mission-s-sports-car-cues-racing-heritage/",
-   "title": "porsche mission S reinterprets the sports car with cues from its racing heritage",
-   "link": "https://www.designboom.com/technology/porsche-mission-s-sports-car-cues-racing-heritage/",
-   "summary": "drawing on the 550 spyder, 911, and GT1, the vision model proposes a future for porsche that looks to its motorsport heritage, questioning the growing dominance of screens inside the car.",
-   "image": "https://www.designboom.com/wp-content/uploads/2026/10/porsche-mission-s-sports-car-cues-racing-heritage-designboom-700-500x400-22b08q85r968.jpg",
-   "source": "Designboom",
-   "published": "2026-10-16T07:45:21+00:00",
-   "categories": [
-    "automotive",
-    "products"
-   ]
-  },
-  {
-   "id": "https://www.designboom.com/design/hollowed-quartzite-steel-form-concav-book-magnetic-bookend-luminaire-ignacio-martinez-todeschini-ignacio-noel/",
-   "title": "hollowed quartzite and steel form concav book, a magnetic bookend luminaire",
-   "link": "https://www.designboom.com/design/hollowed-quartzite-steel-form-concav-book-magnetic-bookend-luminaire-ignacio-martinez-todeschini-ignacio-noel/",
-   "summary": "concav book pairs an L-shaped support and a mobile C-element connected by hidden magnets to turn a functional bookend into an interactive luminary gesture.",
-   "image": "https://www.designboom.com/wp-content/uploads/2026/10/concav-book-ignacio-martinez-todeschini-ignacio-noel-lighting-quartzite-steel-designboom-700-500x400-22b08q85r538.jpg",
-   "source": "Designboom",
-   "published": "2026-10-16T06:15:59+00:00",
-   "categories": [
-    "materials"
    ]
   }
  ]
