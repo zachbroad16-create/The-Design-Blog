@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:57:38.965648+00:00",
+ "updated": "2026-12-15T16:53:32.383257+00:00",
  "sources": [
   {
    "name": "Core77",
@@ -42,6 +42,82 @@
   "https://www.yankodesign.com/feed/"
  ],
  "articles": [
+  {
+   "id": "https://www.designboom.com/design/designboom-unpacked-2026-stories-objects-ideas/",
+   "title": "designboom unpacked 2026: the stories, objects and ideas you loved most",
+   "link": "https://www.designboom.com/design/designboom-unpacked-2026-stories-objects-ideas/",
+   "summary": "from glowing shellac sculptures and playable wooden objects to architectural landmarks and unexpected playlists, we look back at the stories that captured our audience’s attention in 2026.",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-unpacked-2026-stories-objects-ideas-700-500x400-22b08q85r581.jpg",
+   "source": "Designboom",
+   "published": "2026-12-15T16:45:41+00:00",
+   "categories": [
+    "materials"
+   ]
+  },
+  {
+   "id": "https://www.yankodesign.com/2026/12/15/swedish-guest-house-gives-every-room-its-own-garden-exit/?utm_source=rss&utm_medium=rss&utm_campaign=swedish-guest-house-gives-every-room-its-own-garden-exit",
+   "title": "Swedish Guest House Gives Every Room Its Own Garden Exit",
+   "link": "https://www.yankodesign.com/2026/12/15/swedish-guest-house-gives-every-room-its-own-garden-exit/?utm_source=rss&utm_medium=rss&utm_campaign=swedish-guest-house-gives-every-room-its-own-garden-exit",
+   "summary": "Swedish Guest House Gives Every Room Its Own Garden Exit A door handle has a little place to land inside Guest House Ericsson. When one of the rounded interior doors is open, its handle slips...",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/swedish-guest-house-gives-every-room-its-own-garden-exit/guest-house-01.jpg",
+   "source": "Yanko Design",
+   "published": "2026-12-15T16:20:40+00:00",
+   "categories": [
+    "products"
+   ]
+  },
+  {
+   "id": "https://www.yankodesign.com/2026/12/15/this-polly-pocket-cyberdeck-trades-rugged-hardware-for-a-playful-miniature-world/?utm_source=rss&utm_medium=rss&utm_campaign=this-polly-pocket-cyberdeck-trades-rugged-hardware-for-a-playful-miniature-world",
+   "title": "This Polly Pocket Cyberdeck Trades Rugged Hardware for a Playful Miniature World",
+   "link": "https://www.yankodesign.com/2026/12/15/this-polly-pocket-cyberdeck-trades-rugged-hardware-for-a-playful-miniature-world/?utm_source=rss&utm_medium=rss&utm_campaign=this-polly-pocket-cyberdeck-trades-rugged-hardware-for-a-playful-miniature-world",
+   "summary": "This Polly Pocket Cyberdeck Trades Rugged Hardware for a Playful Miniature World Old toys can be difficult to throw away, especially when they hold memories of the tiny worlds we used to play in. Unfortunately, they often...",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/664944/poly-pocket-cyberdeck-08.jpg",
+   "source": "Yanko Design",
+   "published": "2026-12-15T15:20:34+00:00",
+   "categories": [
+    "products"
+   ]
+  },
+  {
+   "id": "https://www.core77.com/posts/146400/Good-n-Bad-Automotive-UIUX-Designs-Spotted-in-2026",
+   "title": "Good & Bad Automotive UI/UX Designs Spotted in 2026",
+   "link": "https://www.core77.com/posts/146400/Good-n-Bad-Automotive-UIUX-Designs-Spotted-in-2026",
+   "summary": "It's no longer enough for new vehicles and concepts to look flashy on the outside; this year we saw a rash of design teams getting creative with the interiors. Some are pushing wild new UI/UX features--for better or…",
+   "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866422_lead_400_146400_.png",
+   "source": "Core77",
+   "published": "2026-12-15T15:00:00+00:00",
+   "categories": [
+    "automotive",
+    "products",
+    "styles"
+   ]
+  },
+  {
+   "id": "https://www.yankodesign.com/2026/12/15/this-portable-fire-pit-comes-apart-so-its-easier-to-pack-after-camping/?utm_source=rss&utm_medium=rss&utm_campaign=this-portable-fire-pit-comes-apart-so-its-easier-to-pack-after-camping",
+   "title": "This Portable Fire Pit Comes Apart So It’s Easier to Pack After Camping",
+   "link": "https://www.yankodesign.com/2026/12/15/this-portable-fire-pit-comes-apart-so-its-easier-to-pack-after-camping/?utm_source=rss&utm_medium=rss&utm_campaign=this-portable-fire-pit-comes-apart-so-its-easier-to-pack-after-camping",
+   "summary": "This Portable Fire Pit Comes Apart So It’s Easier to Pack After Camping Gathering around a fire can be one of the best parts of a camping trip, at least until it’s time to pack everything up. A...",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/this-portable-fire-pit-comes-apart-so-its-easier-to-pack-after-camping/play-metal-fire-place-02.jpg",
+   "source": "Yanko Design",
+   "published": "2026-12-15T14:30:34+00:00",
+   "categories": [
+    "products"
+   ]
+  },
+  {
+   "id": "https://www.core77.com/posts/146399/New-Cars-and-Concept-Designs-of-2026",
+   "title": "New Cars and Concept Designs of 2026",
+   "link": "https://www.core77.com/posts/146399/New-Cars-and-Concept-Designs-of-2026",
+   "summary": "While \"mobility\" has become a big buzzword in the 2020s, automakers still have most of the capital, and thus roll out the splashiest new concepts and production vehicles. This year Europe flexed their design muscles, Saudi Arabia threw…",
+   "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866417_lead_400_146399_.jpg",
+   "source": "Core77",
+   "published": "2026-12-15T14:00:00+00:00",
+   "categories": [
+    "automotive",
+    "products",
+    "styles"
+   ]
+  },
   {
    "id": "https://www.yankodesign.com/2026/12/15/5-road-trip-gadgets-that-still-work-when-you-lose-signal/?utm_source=rss&utm_medium=rss&utm_campaign=5-road-trip-gadgets-that-still-work-when-you-lose-signal",
    "title": "5 Road-Trip Gadgets That Still Work When You Lose Signal",
@@ -10449,21 +10525,6 @@
     "automotive",
     "products",
     "materials"
-   ]
-  },
-  {
-   "id": "https://www.dezeen.com/2026/10/16/tesla-launches-flying-roadster-concept-car/",
-   "title": "Tesla launches flying Roadster concept car",
-   "link": "https://www.dezeen.com/2026/10/16/tesla-launches-flying-roadster-concept-car/",
-   "summary": "Electric car company Tesla has unveiled its flying Roadster vehicle with a demonstration in which the car drove upside down, flipped off a ramp and briefly flew, using compressed-air thrusters that Tesla claims will make it the world's…",
-   "image": "https://static-2026.dezeen.com/uploads/2026/10/tesla-roadster-flying-car_dezeen_2364_sq-1024x1024.jpg",
-   "source": "Dezeen",
-   "published": "2026-10-16T16:07:09+00:00",
-   "categories": [
-    "automotive",
-    "products",
-    "styles",
-    "companies"
    ]
   }
  ]
