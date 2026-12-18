@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:19:50.120467+00:00",
+ "updated": "2026-12-18T09:58:44.445270+00:00",
  "sources": [
   {
    "name": "Core77",
@@ -42,6 +42,28 @@
   "https://www.yankodesign.com/feed/"
  ],
  "articles": [
+  {
+   "id": "https://www.yankodesign.com/2026/12/18/an-armchair-without-arms-makes-woven-cane-the-star/?utm_source=rss&utm_medium=rss&utm_campaign=an-armchair-without-arms-makes-woven-cane-the-star",
+   "title": "An Armchair Without Arms Makes Woven Cane the Star",
+   "link": "https://www.yankodesign.com/2026/12/18/an-armchair-without-arms-makes-woven-cane-the-star/?utm_source=rss&utm_medium=rss&utm_campaign=an-armchair-without-arms-makes-woven-cane-the-star",
+   "summary": "An Armchair Without Arms Makes Woven Cane the Star A lounge chair asks for a surprising amount of room, even before anyone sits down. Broad arms can make it feel inviting, but they also...",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/an-armchair-without-arms-makes-woven-cane-the-star/benjamin-07.jpg",
+   "source": "Yanko Design",
+   "published": "2026-12-18T09:15:19+00:00",
+   "categories": [
+    "products"
+   ]
+  },
+  {
+   "id": "https://www.dezeen.com/2026/12/18/etihad-rail-train-dune-sandworm/",
+   "title": "Etihad Rail transforms passenger train into sandworm ahead of Dune: Part Three release",
+   "link": "https://www.dezeen.com/2026/12/18/etihad-rail-train-dune-sandworm/",
+   "summary": "To mark the arrival of Dune: Part Three in cinemas, the UAE's national rail network has disguised one of its desert-crossing trains as one of the movie's giant sandworms.",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/dune-sandworm-etihad-rail-train_dezeen_2364_sq_2-1024x1024.jpg",
+   "source": "Dezeen",
+   "published": "2026-12-18T09:00:00+00:00",
+   "categories": []
+  },
   {
    "id": "https://www.yankodesign.com/2026/12/17/horow-x70-smart-toilet-leaves-more-of-the-wall-in-view/?utm_source=rss&utm_medium=rss&utm_campaign=horow-x70-smart-toilet-leaves-more-of-the-wall-in-view",
    "title": "HOROW X70 Smart Toilet Leaves More of the Wall in View",
@@ -11284,18 +11306,6 @@
    "published": "2026-10-19T10:00:44+00:00",
    "categories": [
     "styles"
-   ]
-  },
-  {
-   "id": "https://www.designboom.com/design/undulating-plywood-layers-stratum-parametric-public-seating-sculpture-zorka-furniture/",
-   "title": "undulating plywood layers form stratum parametric public seating sculpture",
-   "link": "https://www.designboom.com/design/undulating-plywood-layers-stratum-parametric-public-seating-sculpture-zorka-furniture/",
-   "summary": "the installation bridges the gap between commercial furniture and architectural sculpture, utilizing computational design to create an undulating public seating landscape.",
-   "image": "https://www.designboom.com/wp-content/uploads/2026/10/stratum-monumental-parametric-wooden-bench-zorka-furniture-designboom-700-500x400-22b08q85r740.jpg",
-   "source": "Designboom",
-   "published": "2026-10-19T08:35:59+00:00",
-   "categories": [
-    "products"
    ]
   }
  ]
