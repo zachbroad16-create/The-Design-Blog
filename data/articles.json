@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:53:55.594744+00:00",
+ "updated": "2026-12-20T07:05:25.370571+00:00",
  "sources": [
   {
    "name": "Core77",
@@ -42,6 +42,18 @@
   "https://www.yankodesign.com/feed/"
  ],
  "articles": [
+  {
+   "id": "https://www.designboom.com/design/two-corner-hinged-doors-configuration-brushed-aluminum-steel-cabinet-d-i-georgi-djongarski/",
+   "title": "two corner-hinged doors shift configuration of brushed-aluminum and steel cabinet",
+   "link": "https://www.designboom.com/design/two-corner-hinged-doors-configuration-brushed-aluminum-steel-cabinet-d-i-georgi-djongarski/",
+   "summary": "built from brushed aluminum and polished stainless steel, the d=I cabinet uses corner-joined pivoting doors to alter its storage configuration along a shared axis.",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/georgi-djongarski-d-i-cabinet-aluminum-steel-designboom-700-500x400-22b08q85r553.jpg",
+   "source": "Designboom",
+   "published": "2026-12-20T06:45:10+00:00",
+   "categories": [
+    "materials"
+   ]
+  },
   {
    "id": "https://www.yankodesign.com/2026/12/19/blueair-pedestal-air-circulator-fan-review-soft-looks-strong-airflow/?utm_source=rss&utm_medium=rss&utm_campaign=blueair-pedestal-air-circulator-fan-review-soft-looks-strong-airflow",
    "title": "Blueair Pedestal Air Circulator Fan Review: Soft Looks, Strong Airflow",
@@ -11281,19 +11293,6 @@
    "source": "Designboom",
    "published": "2026-10-23T18:10:40+00:00",
    "categories": []
-  },
-  {
-   "id": "https://www.designboom.com/technology/first-drive-rolls-royce-spectre-series-ii-brings-more-range-speed-and-material-craft-to-stockholm/",
-   "title": "first drive: rolls-royce spectre series II brings more range, speed and material craft to stockholm",
-   "link": "https://www.designboom.com/technology/first-drive-rolls-royce-spectre-series-ii-brings-more-range-speed-and-material-craft-to-stockholm/",
-   "summary": "rolls-royce tests the 390-mile range of its gradient-painted spectre series II on the streets of stockholm and beyond.",
-   "image": "https://www.designboom.com/wp-content/uploads/2026/10/first-drive-rolls-royce-spectre-series-ii-brings-more-range-speed-and-material-craft-to-stockholm-designboom700-500x400-22b08q85r066.jpg",
-   "source": "Designboom",
-   "published": "2026-10-23T08:55:49+00:00",
-   "categories": [
-    "automotive",
-    "materials"
-   ]
   }
  ]
 }
