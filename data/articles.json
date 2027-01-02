@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:25:35.884253+00:00",
+ "updated": "2027-01-02T16:18:45.409350+00:00",
  "sources": [
   {
    "name": "Core77",
@@ -42,6 +42,18 @@
   "https://www.yankodesign.com/feed/"
  ],
  "articles": [
+  {
+   "id": "https://www.yankodesign.com/2027/01/02/5-tech-gadgets-for-people-who-hate-complicated-tech/?utm_source=rss&utm_medium=rss&utm_campaign=5-tech-gadgets-for-people-who-hate-complicated-tech",
+   "title": "5 Tech Gadgets for People Who Hate Complicated Tech",
+   "link": "https://www.yankodesign.com/2027/01/02/5-tech-gadgets-for-people-who-hate-complicated-tech/?utm_source=rss&utm_medium=rss&utm_campaign=5-tech-gadgets-for-people-who-hate-complicated-tech",
+   "summary": "5 Tech Gadgets for People Who Hate Complicated Tech An alarm clock should tell you whether the alarm is on without making you hunt for a tiny bell icon. A CD player should let...",
+   "image": "https://www.yankodesign.com/images/design_news/2026/04/hmd-terra-m-can-do-what-flagship-smartphones-cant-even-handle/hmd-terra-m-rugged-phone-06.jpg",
+   "source": "Yanko Design",
+   "published": "2027-01-02T12:40:33+00:00",
+   "categories": [
+    "products"
+   ]
+  },
   {
    "id": "https://www.yankodesign.com/2027/01/01/your-car-seat-is-smarter-than-your-office-chair-and-libernovos-holiday-sale-wants-to-fix-that/?utm_source=rss&utm_medium=rss&utm_campaign=your-car-seat-is-smarter-than-your-office-chair-and-libernovos-holiday-sale-wants-to-fix-that",
    "title": "Your car seat is smarter than your office chair, and LiberNovo’s Holiday Sale wants to fix that",
@@ -11209,19 +11221,6 @@
    "categories": [
     "styles",
     "products"
-   ]
-  },
-  {
-   "id": "https://www.designboom.com/design/dfa-awards-2026/",
-   "title": "DFA awards 2026 turn regional heritage into global design",
-   "link": "https://www.designboom.com/design/dfa-awards-2026/",
-   "summary": "grounded in cultural lineage yet operating globally, this year's laureates at the DFA awards 2026 span architecture, material innovation, spatial hospitality, and electric mobility.",
-   "image": "https://www.designboom.com/wp-content/uploads/2026/11/china-academy-of-art-liangshu-campus-dfa-awards-designboom-700-500x400-22b08q85r078.jpg",
-   "source": "Designboom",
-   "published": "2026-11-17T11:00:54+00:00",
-   "categories": [
-    "materials",
-    "companies"
    ]
   }
  ]
